@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-02T15:51:52+05:30",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "vram_gb": 32,
+    "architecture": "Blackwell",
+    "compute_capability": "sm_120",
+    "os": "Ubuntu Linux",
+    "driver": "595.99.02",
+    "cuda": "13.2"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "package_manager": "uv",
+    "pytorch": "2.11.0+cu128",
+    "lerobot": "0.7.0",
+    "gym_pusht": "0.1.8"
+  },
+  "runs": [
+    {
+      "id": "gemm-bf16-4096",
+      "task": "BF16 4096x4096 GEMM",
+      "model": null,
+      "simulator": null,
+      "dataset": null,
+      "status": "verified",
+      "metrics": {
+        "tflops": 178.2,
+        "ms_per_matmul": 0.77
+      },
+      "date": "2026-12-02",
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "lab1-dataset-qa-lerobot-pusht",
+      "task": "Lab 1 Dataset QA",
+      "model": null,
+      "simulator": null,
+      "dataset": "lerobot/pusht",
+      "status": "verified",
+      "metrics": {
+        "episodes": 206,
+        "frames": 25650,
+        "hz": 10,
+        "result": "PASS",
+        "nans": 0,
+        "timestamp_jitter_ms": 0.00
+      },
+      "date": "2026-12-02",
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "pusht-diffusion",
+      "task": "PushT Diffusion",
+      "model": "Diffusion",
+      "simulator": null,
+      "dataset": null,
+      "status": "queued",
+      "metrics": null,
+      "date": null,
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "pusht-act",
+      "task": "PushT ACT",
+      "model": "ACT",
+      "simulator": null,
+      "dataset": null,
+      "status": "queued",
+      "metrics": null,
+      "date": null,
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "aloha-transfer-cube-act",
+      "task": "ALOHA Transfer Cube ACT",
+      "model": "ACT",
+      "simulator": null,
+      "dataset": null,
+      "status": "queued",
+      "metrics": null,
+      "date": null,
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "smolvla-libero",
+      "task": "SmolVLA LIBERO",
+      "model": "SmolVLA",
+      "simulator": null,
+      "dataset": null,
+      "status": "queued",
+      "metrics": null,
+      "date": null,
+      "repo": null,
+      "hf": null
+    },
+    {
+      "id": "isaac-lab-parallel-rl",
+      "task": "Isaac Lab Parallel RL",
+      "model": null,
+      "simulator": "Isaac Lab",
+      "dataset": null,
+      "status": "queued",
+      "metrics": null,
+      "date": null,
+      "repo": null,
+      "hf": null
+    }
+  ]
+}

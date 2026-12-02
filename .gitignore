@@ -1,0 +1,63 @@
+# Secrets and credentials
+.env
+.env.*
+*.env
+*token*
+secrets
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.engine
+*.plan
+
+# Videos and large media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Experiment outputs
+wandb/
+outputs/
+checkpoints/
+runs/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# Editor and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
